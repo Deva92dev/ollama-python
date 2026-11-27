@@ -25,3 +25,5 @@ sudo systemctl daemon-reload
 sudo systemctl restart ollama.service
 systemctl is-active ollama.service
 sudo ss -ltnp | grep ':11434'
+
+sudo systemctl stop ollama.service (to stop service deamon)
